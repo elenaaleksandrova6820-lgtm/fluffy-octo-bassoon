@@ -1,0 +1,612 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Елена Александрова | HR Director & AI Transformation</title>
+
+<style>
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background: #101421;
+    color: #e8ecf5;
+    font: 16px/1.65 system-ui, -apple-system, 
+          "Segoe UI", sans-serif;
+}
+
+main {
+    max-width: 1120px;
+    margin: auto;
+    padding: 64px 28px;
+}
+
+header {
+    padding: 45px 0 52px;
+    border-bottom: 1px solid #343d53;
+}
+
+.eyebrow {
+    color: #a7b8d8;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    font-size: 13px;
+}
+
+h1 {
+    font-size: clamp(36px, 7vw, 76px);
+    line-height: 1.08;
+    letter-spacing: -0.045em;
+    margin: 22px 0;
+    background: linear-gradient(
+        110deg, #ffffff, #a5c9ff, #c4a4ff
+    );
+    background-clip: text;
+    -webkit-background-clip: text;
+    color: transparent;
+}
+
+header p {
+    color: #c4cde0;
+    font-size: clamp(16px, 2vw, 22px);
+}
+
+.motto {
+    color: #a8baff;
+    font-style: italic;
+}
+
+section {
+    margin-top: 48px;
+}
+
+h2 {
+    font-size: clamp(23px, 3vw, 32px);
+    line-height: 1.25;
+    margin: 0 0 22px;
+}
+
+h2 span {
+    color: #a9a6ff;
+    font-size: 15px;
+    margin-right: 14px;
+    letter-spacing: 0.1em;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(
+        auto-fit, minmax(min(100%, 260px), 1fr)
+    );
+    gap: 14px;
+}
+
+.stats {
+    grid-template-columns: repeat(
+        auto-fit, minmax(min(100%, 210px), 1fr)
+    );
+}
+
+.card {
+    background: linear-gradient(
+        145deg, #20283b, #171d2d
+    );
+    border: 1px solid #35415b;
+    border-radius: 16px;
+    padding: 22px;
+    transition: transform 0.25s,
+                border-color 0.25s,
+                box-shadow 0.25s;
+}
+
+.card:hover,
+.card:focus-within {
+    transform: translateY(-5px);
+    border-color: #a9a6ff;
+    box-shadow: 0 12px 32px #0005;
+}
+
+.number {
+    display: block;
+    color: #b7c8ff;
+    font-size: clamp(28px, 4vw, 42px);
+    font-weight: 750;
+    line-height: 1.2;
+    margin-bottom: 10px;
+}
+
+h3 {
+    font-size: 18px;
+    margin: 0 0 10px;
+    color: #f5f6ff;
+}
+
+.card p {
+    margin: 0;
+    color: #c8d0e1;
+}
+
+.case {
+    border-left: 3px solid #a9a6ff;
+    background: #20283d;
+    padding: 12px 14px;
+    border-radius: 0 8px 8px 0;
+    margin: 12px 0;
+}
+
+.case strong {
+    color: #d0c8ff;
+    font-size: 23px;
+    display: block;
+}
+
+.tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 9px;
+}
+
+.tag {
+    border: 1px solid #45516b;
+    border-radius: 30px;
+    padding: 7px 14px;
+    background: #1b2335;
+    color: #d9e3fa;
+    transition: all 0.25s ease;
+}
+
+.tag:hover {
+    background: #35365c;
+    border-color: #a9a6ff;
+    transform: translateY(-2px);
+}
+
+.muted {
+    color: #a7b8d8;
+    margin-top: 18px;
+}
+
+.ai {
+    background: linear-gradient(
+        135deg, #25223d, #17283d
+    );
+    padding: 26px;
+    border-radius: 20px;
+    border: 1px solid #454565;
+}
+
+.ai .card {
+    background: #151b2b99;
+}
+
+footer {
+    margin-top: 48px;
+    padding: 28px 0;
+    border-top: 1px solid #343d53;
+}
+
+a {
+    color: #b9ceff;
+    text-decoration: none;
+    overflow-wrap: anywhere;
+}
+
+a:hover {
+    color: #ffffff;
+    text-decoration: underline;
+}
+
+a:focus-visible {
+    outline: 2px solid #b9ceff;
+    outline-offset: 4px;
+}
+
+/* Адаптация для мобильных устройств */
+
+@media (max-width: 560px) {
+    main {
+        padding: 24px 16px;
+    }
+
+    header {
+        padding: 24px 0;
+    }
+
+    section {
+        margin-top: 34px;
+    }
+
+    .ai {
+        padding: 16px;
+    }
+
+    .card {
+        padding: 18px;
+    }
+}
+
+/* Отключение анимации при необходимости */
+
+@media (prefers-reduced-motion: reduce) {
+    .card, .tag {
+        transition: none;
+    }
+
+    .card:hover, .tag:hover {
+        transform: none;
+    }
+}
+
+/* Версия для печати */
+
+@media print {
+    body {
+        background: white;
+        color: #172033;
+    }
+
+    main {
+        padding: 0;
+    }
+
+    h1 {
+        background: none;
+        color: #172033;
+    }
+
+    .card, .ai, .case, .tag, .ai .card {
+        background: white;
+        color: #172033;
+        break-inside: avoid;
+    }
+
+    .card p, h3, .number, .case strong,
+    .muted, header p, .motto, a, .eyebrow {
+        color: #172033;
+    }
+
+    .card:hover {
+        transform: none;
+        box-shadow: none;
+    }
+}
+</style>
+</head>
+
+<body>
+<main>
+
+<!-- ЗАГОЛОВОК -->
+
+<header>
+    <div class="eyebrow">
+        Executive Profile / HR &amp; AI
+    </div>
+
+    <h1>ЕЛЕНА<br>АЛЕКСАНДРОВА</h1>
+
+    <p>
+        HR Director | HR Strategy |
+        Business Efficiency | AI Transformation
+    </p>
+
+    <p class="motto">
+        Люди. Экономика. Технологии. Результат.
+    </p>
+</header>
+
+<!-- 01. МАСШТАБ УПРАВЛЕНИЯ -->
+
+<section>
+    <h2><span>01</span>Масштаб управления</h2>
+
+    <div class="grid stats">
+
+        <div class="card">
+            <strong class="number">19+ лет</strong>
+            профессионального опыта в HR
+        </div>
+
+        <div class="card">
+            <strong class="number">5 000</strong>
+            сотрудников — масштаб HR-сопровождения
+        </div>
+
+        <div class="card">
+            <strong class="number">4 сети</strong>
+            250 магазинов
+        </div>
+
+        <div class="card">
+            <strong class="number">20+</strong>
+            сотрудников в прямом подчинении
+        </div>
+
+    </div>
+
+    <p class="muted">
+        Ритейл · Банковский сектор · IT ·
+        Промышленность · HoReCa
+    </p>
+</section>
+
+<!-- 02. КОМПЕТЕНЦИИ И БИЗНЕС-РЕЗУЛЬТАТЫ -->
+
+<section>
+    <h2>
+        <span>02</span>
+        Ключевые компетенции и бизнес-результаты
+    </h2>
+
+    <div class="grid">
+
+        <div class="card">
+            <h3>Экономика персонала</h3>
+            <div class="case">
+                <strong>204 млн руб.</strong>
+                Годовой эффект оптимизации ФОТ
+                в пересчёте на 12 месяцев.
+            </div>
+            <p>
+                Бюджетирование, сценарное
+                моделирование затрат.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>Производительность труда</h3>
+            <div class="case">
+                <strong>+32–63%</strong>
+                Рост производительности труда
+            </div>
+            <p>
+                Внедрение лимитов часов,
+                целевой производительности
+                и драйверного расчёта численности.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>Организационное развитие</h3>
+            <p>
+                Проектирование и трансформация
+                оргструктур, аудит функций,
+                устранение дублирования,
+                оптимизация штатной численности.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>C&amp;B</h3>
+            <p>
+                Разработка моделей мотивации,
+                систем KPI, оценка должностей
+                по Hay, анализ рынка заработных плат.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>Управление текучестью</h3>
+            <div class="case">
+                <strong>−26%</strong>
+                Снижение текучести за год.
+            </div>
+            <p>
+                Разработка программ
+                удержания персонала.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>Обучение и развитие</h3>
+            <div class="case">
+                <strong>58% → 90%</strong>
+                Рост обученности персонала.
+            </div>
+            <p>Организация фабрики обучения.</p>
+        </div>
+
+        <div class="card">
+            <h3>Talent Management</h3>
+            <div class="case">
+                <strong>+20%</strong>
+                Рост количества карьерных переходов.
+            </div>
+            <p>
+                Кадровый резерв, оценка компетенций,
+                карьерные маршруты.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>Recruitment</h3>
+            <div class="case">
+                <strong>1 000+</strong>
+                вакансий в месяц
+            </div>
+            <p>Управление массовым наймом.</p>
+        </div>
+
+        <div class="card">
+            <h3>IT Recruitment</h3>
+            <div class="case">
+                <strong>30</strong>
+                трудоустроенных выпускников.
+            </div>
+            <p>
+                Запуск Java-школы
+                и школы тестирования.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>HR Digital</h3>
+            <p>
+                Автоматизация HR-процессов,
+                пребординга, exit-интервью,
+                внедрение онлайн-аналитики.
+            </p>
+        </div>
+
+    </div>
+</section>
+
+<!-- 03. УПРАВЛЕНЧЕСКИЕ КОМПЕТЕНЦИИ -->
+
+<section>
+    <h2>
+        <span>03</span>
+        Управленческие компетенции
+    </h2>
+
+    <div class="tags">
+        <span class="tag">HR-стратегия</span>
+        <span class="tag">Управление изменениями</span>
+        <span class="tag">
+            Стратегическое партнёрство с бизнесом
+        </span>
+        <span class="tag">
+            Построение HR-функции с нуля
+        </span>
+        <span class="tag">
+            Управление распределёнными командами
+        </span>
+        <span class="tag">Performance Management</span>
+        <span class="tag">Корпоративная культура</span>
+        <span class="tag">Управление вовлечённостью</span>
+        <span class="tag">Трудовое законодательство</span>
+    </div>
+</section>
+
+<!-- 04. AI-КОМПЕТЕНЦИИ -->
+
+<section class="ai">
+    <h2><span>04</span>AI-компетенции</h2>
+
+    <div class="grid">
+
+        <div class="card">
+            <h3>AI-аналитика</h3>
+            <p>
+                Анализ данных, прогнозирование,
+                проверка бизнес-гипотез.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>Финансовое моделирование</h3>
+            <p>
+                Сценарные расчёты, бюджетирование,
+                оценка экономического эффекта.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>Промт-инжиниринг</h3>
+            <p>
+                Разработка профессиональных
+                запросов и AI-решений.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>AI-агенты</h3>
+            <p>
+                Создание специализированных
+                цифровых помощников.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>Автоматизация</h3>
+            <p>
+                Дашборды, отчётность,
+                документооборот, базы знаний.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>No-code разработка</h3>
+            <p>
+                Создание бизнес-приложений,
+                калькуляторов и цифровых прототипов.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>AI-контент</h3>
+            <p>
+                Презентации, обучающие видео,
+                цифровые аватары.
+            </p>
+        </div>
+
+    </div>
+</section>
+
+<!-- 05. ПРОФЕССИОНАЛЬНЫЙ ИНСТРУМЕНТАРИЙ -->
+
+<section>
+    <h2>
+        <span>05</span>
+        Профессиональный инструментарий
+    </h2>
+
+    <div class="tags">
+        <span class="tag">ChatGPT</span>
+        <span class="tag">AI-агенты</span>
+        <span class="tag">Excel</span>
+        <span class="tag">Google Sheets</span>
+        <span class="tag">SAP</span>
+        <span class="tag">1С</span>
+        <span class="tag">Skillaz</span>
+        <span class="tag">E-Staff</span>
+        <span class="tag">WebTutor</span>
+        <span class="tag">Happy Job</span>
+        <span class="tag">Miro</span>
+        <span class="tag">HeyGen</span>
+    </div>
+</section>
+
+<!-- 06. ОБРАЗОВАНИЕ -->
+
+<section>
+    <h2><span>06</span>Образование</h2>
+
+    <div class="card">
+        <p>
+            Филологический факультет ·
+            Президентская программа подготовки
+            управленческих кадров ·
+            Организационный дизайн EXPERTUM ·
+            Психометрика SHL ·
+            HR BP и IT-рекрутмент ·
+            AI-навыки для финансиста —
+            Софья Бурцева и Натали Васильева
+        </p>
+    </div>
+</section>
+
+<!-- КОНТАКТЫ -->
+
+<footer>
+    <h2>Контакты</h2>
+
+    <a href="tel:+79093161892">
+        +7 (909) 316-18-92
+    </a>
+
+    &nbsp; | &nbsp;
+
+    <a href="mailto:ealeksandrova2016@yandex.ru">
+        ealeksandrova2016@yandex.ru
+    </a>
+</footer>
+
+</main>
+</body>
+</html>
